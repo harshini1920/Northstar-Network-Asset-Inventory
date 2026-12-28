@@ -1,0 +1,4 @@
+source_id,raw_url,reason
+U10,https://old.northstar.test/legacy,Hostname is not included in the approved scope
+U11,https://pay.partner.invalid/checkout,External third-party hostname outside approved scope
+U12,https://northstar.test.external.invalid/login,External hostname outside approved scope; not a subdomain of northstar.test

@@ -1,0 +1,15 @@
+source_id,raw_url
+U01,https://northstar.test/
+U02,https://www.northstar.test/
+U03,https://portal.northstar.test/login
+U04,https://portal.northstar.test/login
+U05,https://api.northstar.test/health
+U06,https://docs.northstar.test/guides
+U07,https://northstar.test/search?q=course
+U08,https://northstar.test/search?q=network
+U09,https://northstar.test/assets/site.css
+U10,https://old.northstar.test/legacy
+U11,https://pay.partner.invalid/checkout
+U12,https://northstar.test.external.invalid/login
+U13,https://portal.northstar.test/login#help
+U14,https://api.northstar.test/v1/catalog?page=1
