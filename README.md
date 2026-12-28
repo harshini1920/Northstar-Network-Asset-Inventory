@@ -27,4 +27,5 @@ Only five approved Northstar hostnames are included.
 No live scanning, DNS resolution, crawling or HTTP requests are performed.
 
 ## Status
-In Progress
+
+Completed – All six assessment tasks and deliverables have been published.
