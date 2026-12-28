@@ -1,16 +1,16 @@
 import csv
+from pathlib import Path
 from urllib.parse import urlparse
 
-# Read raw URLs
-with open("raw_urls.csv", "r") as file:
+BASE_DIR = Path(__file__).resolve().parent
+
+with open(BASE_DIR / "raw_urls.csv", newline="") as file:
     raw = list(csv.DictReader(file))
 
-# Read cleaned URLs
-with open("urls_clean.csv", "r") as file:
+with open(BASE_DIR / "urls_clean.csv", newline="") as file:
     clean = list(csv.DictReader(file))
 
-# Read rejected URLs
-with open("rejected_urls.csv", "r") as file:
+with open(BASE_DIR / "rejected_urls.csv", newline="") as file:
     rejected = list(csv.DictReader(file))
 
 approved_hosts = {
