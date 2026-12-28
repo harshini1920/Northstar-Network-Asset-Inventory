@@ -1,0 +1,3 @@
+record_id,activity,approved_hostname,evidence_to_collect,http_path,scope_boundary,execution_status
+V01,DNS validation,api.northstar.test,Record DNS response type and returned address or alias,Not applicable,Only query api.northstar.test; no other hostname,Proposed - Not executed
+V02,HTTP validation,portal.northstar.test,Record HTTP status and response headers for the requested route,/login,Only request https://portal.northstar.test/login; no other route or hostname,Proposed - Not executed

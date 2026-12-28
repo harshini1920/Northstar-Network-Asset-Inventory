@@ -1,0 +1,7 @@
+hostname,dns_result,observed_http_path,http_status,source_ids,fact_based_interpretation
+northstar.test,A 10.44.20.10,/,200,D01;H01,Root hostname resolved to the observed IPv4 address and returned an HTML landing page
+www.northstar.test,CNAME northstar.test,/,301,D02;H02,WWW is an alias of the root hostname and the observed HTTP request redirected to the root URL
+api.northstar.test,A 10.44.20.20,/health,200,D03;H03,API hostname resolved to the observed IPv4 address and returned a JSON health response
+portal.northstar.test,A 10.44.20.30,/,403,D04;H04,Portal hostname resolved to the observed IPv4 address but its root request was refused
+docs.northstar.test,CNAME help.vendor.invalid,/guides,200,D05;H05,Documentation hostname aliases an external provider and the observed guides request returned a documentation page
+old.northstar.test,NXDOMAIN,Not observed,Not observed,D06,The queried hostname returned NXDOMAIN at T0 and no HTTP observation was supplied
